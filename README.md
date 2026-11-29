@@ -26,7 +26,7 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
     </td>
     <td align="center" width="33%">
       <a href="assets/screenshots/06-gboard-custom-themes.jpg"><img src="assets/screenshots/06-gboard-custom-themes.jpg" width="250" alt="Gboard custom theme picker"></a><br>
-      <sub><b>Gboard - Tema Kustom</b></sub>
+      <sub><b>Gboard - Costume Theme</b></sub>
     </td>
     <td align="center" width="33%">
       <a href="assets/screenshots/05-gboard-patches.jpg"><img src="assets/screenshots/05-gboard-patches.jpg" width="250" alt="Gboard patch settings menu"></a><br>
