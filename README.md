@@ -21,18 +21,16 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="assets/screenshots/04-gboard-frosted-glass.jpg"><img src="assets/screenshots/04-gboard-frosted-glass.jpg" width="250" alt="Gboard Frosted Glass settings with live blur"></a><br>
-      <sub><b>Gboard</b><br>Frosted Glass with live blur and custom transparency</sub>
+      <a href="assets/screenshots/04-gboard-frosted-glass.jpg"><img src="assets/screenshots/04-gboard-frosted-glass.jpg" width="250" alt="Gboard Frosted Glass settings"></a><br>
+      <sub><b>Gboard - Frosted Glass</b></sub>
     </td>
     <td align="center" width="33%">
-      <a href="assets/screenshots/05-gboard-patches.jpg"><img src="assets/screenshots/05-gboard-patches.jpg" width="250" alt="Gboard patch settings menu titled Patches - Build By Yudharn"></a><br>
-      <sub><b>Gboard</b><br>Patch settings: <b>Patches - Build By Yudharn</b></sub>
+      <a href="assets/screenshots/06-gboard-custom-themes.jpg"><img src="assets/screenshots/06-gboard-custom-themes.jpg" width="250" alt="Gboard custom theme picker"></a><br>
+      <sub><b>Gboard - Tema Kustom</b></sub>
     </td>
-    <td align="center" width="33%" valign="middle">
-      <sub>
-        Both YouTube apps show <b>Morphe (Patch By Yudharn)</b> in their settings,<br>
-        so you can always tell these builds from the official ones.
-      </sub>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/05-gboard-patches.jpg"><img src="assets/screenshots/05-gboard-patches.jpg" width="250" alt="Gboard patch settings menu"></a><br>
+      <sub><b>Gboard - Patches</b></sub>
     </td>
   </tr>
 </table>
