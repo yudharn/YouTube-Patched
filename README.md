@@ -1,6 +1,41 @@
 # YouTube, YouTube Music & Gboard Morphe (Root, no MicroG)
 
-Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morphe.software), for rooted phones. YouTube and YouTube Music use the [Morphe patches](https://github.com/MorpheApp/morphe-patches), Gboard uses [Gboard Patches](https://github.com/jasonwu1994/Gboard-patches) by jasonwu1994. There's no code in this repo, just the [Releases](https://github.com/yudharn/YouTube-Morphe/releases).
+Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morphe.software), for rooted phones. YouTube and YouTube Music use the [Morphe patches](https://github.com/MorpheApp/morphe-patches), Gboard uses [Gboard Patches](https://github.com/jasonwu1994/Gboard-patches) by jasonwu1994. There's no code in this repo, just the [Releases](https://github.com/yudharn/YouTube-Patched/releases).
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/01-youtube-premium.jpg"><img src="assets/screenshots/01-youtube-premium.jpg" width="250" alt="YouTube Premium home screen, ads removed"></a><br>
+      <sub><b>YouTube</b><br>Premium home, ads gone, stock icon and name</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/02-youtube-music.jpg"><img src="assets/screenshots/02-youtube-music.jpg" width="250" alt="YouTube Music home screen, signed in with a Google account"></a><br>
+      <sub><b>YouTube Music</b><br>Signed in through regular Play Services</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/03-youtube-music-lyrics.jpg"><img src="assets/screenshots/03-youtube-music-lyrics.jpg" width="250" alt="YouTube Music lyrics screen with translation"></a><br>
+      <sub><b>YouTube Music</b><br>Lyrics with translation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/04-gboard-frosted-glass.jpg"><img src="assets/screenshots/04-gboard-frosted-glass.jpg" width="250" alt="Gboard Frosted Glass settings with live blur"></a><br>
+      <sub><b>Gboard</b><br>Frosted Glass with live blur and custom transparency</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/05-gboard-patches.jpg"><img src="assets/screenshots/05-gboard-patches.jpg" width="250" alt="Gboard patch settings menu titled Patches - Build By Yudharn"></a><br>
+      <sub><b>Gboard</b><br>Patch settings: <b>Patches - Build By Yudharn</b></sub>
+    </td>
+    <td align="center" width="33%" valign="middle">
+      <sub>
+        Both YouTube apps show <b>Morphe (Patch By Yudharn)</b> in their settings,<br>
+        so you can always tell these builds from the official ones.
+      </sub>
+    </td>
+  </tr>
+</table>
 
 How these builds differ from the default patch settings:
 
@@ -41,7 +76,7 @@ No root? Then these builds aren't for you. Use Morphe Manager with MicroG instea
 
 ## Installing
 
-1. Grab the APK you want from the [latest release](https://github.com/yudharn/YouTube-Morphe/releases/latest).
+1. Grab the APK you want from the [latest release](https://github.com/yudharn/YouTube-Patched/releases/latest).
 2. Optionally, check its hash against the SHA-256 list in the release notes.
 3. Install it over the stock app from the Play Store. Your existing data and account stay where they are.
 
