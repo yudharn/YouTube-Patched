@@ -45,7 +45,7 @@ How these builds differ from the default patch settings:
 
 To tell these builds apart from official ones, look for these settings entries:
 
-- YouTube and YouTube Music: **Morphe (Patch By Yudharn)**
+- YouTube and YouTube Music: **Morphe (Build By Yudharn)**
 - Gboard: **Patches - Build By Yudharn**
 
 New builds come out on their own whenever there are new patches or a newer supported app version. A release holds all three apps, and the ones that didn't change are carried over from the previous release. If a build fails, the release can still go out with the older APK of that app, so check the version in the file name.
@@ -90,6 +90,18 @@ Turn off auto-updates for YouTube, YouTube Music and Gboard in the Play Store, o
 Just install the newer APK over the old one. Your patch settings carry over.
 
 Before a big jump in versions, it's still worth backing up your settings. The YouTube apps have import/export in the Morphe settings, and Gboard has Backup & Restore in the patches settings.
+
+## Update notice in the app
+
+YouTube and YouTube Music check this repo when you open them (at most once every 30 minutes). When the latest release has a newer build of the app (a newer app version, or the same version built with newer patches), a dialog shows up:
+
+- **Download** downloads the APK with Android's download manager. Tap the notification when it's done to install it.
+- **Skip this version** stops the dialog for that release only. A newer release shows it again.
+- **Later** closes it. It comes back the next time you open the app, 30 minutes or more later.
+
+The dialog also has a **Release notes** link that opens the release page on GitHub, with the changes and the SHA-256 of each APK.
+
+This replaces Morphe's own "patches update notice", so the setting for it in the Morphe settings has no effect. Gboard doesn't have the dialog, so check the [releases](https://github.com/yudharn/YouTube-Patched/releases) for Gboard updates.
 
 ## Files in a release
 
