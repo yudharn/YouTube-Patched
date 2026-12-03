@@ -101,6 +101,8 @@ YouTube and YouTube Music check this repo when you open them (at most once every
 
 The dialog also has a **Release notes** link that opens the release page on GitHub, with the changes and the SHA-256 of each APK.
 
+To check by hand, open the app's settings and tap **Check for updates**, right below the Morphe entry. A manual check ignores the 30-minute wait and a skipped release, and always tells you the result, even when you're already on the newest build.
+
 This replaces Morphe's own "patches update notice", so the setting for it in the Morphe settings has no effect. Gboard doesn't have the dialog, so check the [releases](https://github.com/yudharn/YouTube-Patched/releases) for Gboard updates.
 
 ## Files in a release
@@ -145,5 +147,7 @@ Please report bugs in the patches themselves to their own repo: [Morphe patches]
 ## License
 
 The patches inside these APKs are licensed under the GNU GPLv3, see [LICENSE](LICENSE). [NOTICE](NOTICE) carries the extra terms Morphe asks every derivative build to keep. The patch source code is at [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) and [jasonwu1994/Gboard-patches](https://github.com/jasonwu1994/Gboard-patches), which has its own [NOTICE](https://github.com/jasonwu1994/Gboard-patches/blob/main/NOTICE).
+
+These builds are modified versions of the Morphe patches, not official Morphe builds. The changes (the update check, the "Check for updates" entry and the settings title) are not part of Morphe. Their source code, and the scripts that apply them while building, are in the workflow at [yudharn/Builder](https://github.com/yudharn/Builder). Report problems with them here, not to the Morphe team.
 
 YouTube, YouTube Music and Gboard are Google's apps and are not covered by that license. This project has no connection to Google, the Morphe team or jasonwu1994. The "Morphe" name and logo belong to the Morphe project. Use at your own risk.
