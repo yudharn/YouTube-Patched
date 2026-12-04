@@ -1,0 +1,66 @@
+name: Update badges
+
+on:
+  schedule:
+    # Every day at 00:17 UTC
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: badges
+  cancel-in-progress: true
+
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect repo stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          stars=$(gh api "repos/$REPO" --jq '.stargazers_count')
+
+          downloads=$(gh api --paginate "repos/$REPO/releases" \
+            --jq '[.[].assets[].download_count] | add // 0' \
+            | awk '{ total += $1 } END { print total + 0 }')
+
+          tag=$(gh api "repos/$REPO/releases/latest" --jq '.tag_name')
+          version=$(printf '%s' "$tag" | sed -E 's/^morphe-(v[0-9]+\.[0-9]+\.[0-9]+(-dev\.[0-9]+)?).*/\1/')
+          if [ "$version" = "$tag" ]; then
+            version="$tag"
+          fi
+
+          write_badge() {
+            jq -n \
+              --arg label "$1" \
+              --arg message "$2" \
+              '{schemaVersion: 1, label: $label, message: $message, color: "ff0033", style: "for-the-badge"}' \
+              > "badges/$3.json"
+          }
+
+          mkdir -p badges
+          write_badge "stars" "$stars" "stars"
+          write_badge "downloads" "$downloads" "downloads"
+          write_badge "latest release" "$version" "release"
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- badges; then
+            echo "Badges are already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add badges
+          git commit -m "Update badges"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push

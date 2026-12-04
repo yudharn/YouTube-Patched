@@ -1,7 +1,8 @@
 # YouTube, YouTube Music & Gboard Morphe (Root, no MicroG)
 
-[![Latest release](https://img.shields.io/github/v/release/yudharn/YouTube-Patched?style=for-the-badge&label=latest%20release&color=ff0033)](https://github.com/yudharn/YouTube-Patched/releases/latest)
-[![Total downloads](https://img.shields.io/github/downloads/yudharn/YouTube-Patched/total?style=for-the-badge&label=downloads&color=ff0033)](https://github.com/yudharn/YouTube-Patched/releases)
+[![Latest release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyudharn%2FYouTube-Patched%2Fmain%2Fbadges%2Frelease.json)](https://github.com/yudharn/YouTube-Patched/releases/latest)
+[![Total downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyudharn%2FYouTube-Patched%2Fmain%2Fbadges%2Fdownloads.json)](https://github.com/yudharn/YouTube-Patched/releases)
+[![GitHub stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyudharn%2FYouTube-Patched%2Fmain%2Fbadges%2Fstars.json)](https://github.com/yudharn/YouTube-Patched/stargazers)
 
 Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morphe.software), for rooted phones. YouTube and YouTube Music use the [Morphe patches](https://github.com/MorpheApp/morphe-patches), Gboard uses [Gboard Patches](https://github.com/jasonwu1994/Gboard-patches) by jasonwu1994. There's no code in this repo, just the [Releases](https://github.com/yudharn/YouTube-Patched/releases).
 
