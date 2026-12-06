@@ -152,6 +152,6 @@ Please report bugs in the patches themselves to their own repo: [Morphe patches]
 
 The patches inside these APKs are licensed under the GNU GPLv3, see [LICENSE](LICENSE). [NOTICE](NOTICE) carries the extra terms Morphe asks every derivative build to keep. The patch source code is at [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) and [jasonwu1994/Gboard-patches](https://github.com/jasonwu1994/Gboard-patches), which has its own [NOTICE](https://github.com/jasonwu1994/Gboard-patches/blob/main/NOTICE).
 
-These builds are modified versions of the Morphe patches, not official Morphe builds. The changes (the update check, the "Check for updates" entry and the settings title) are not part of Morphe. Their source code, and the scripts that apply them while building, are in the workflow at [yudharn/Builder]. Report problems with them here, not to the Morphe team.
+These builds are modified versions of the Morphe patches, not official Morphe builds. The changes (the update check, the "Check for updates" entry and the settings title) are not part of Morphe. Report problems with them here, not to the Morphe team.
 
 YouTube, YouTube Music and Gboard are Google's apps and are not covered by that license. This project has no connection to Google, the Morphe team or jasonwu1994. The "Morphe" name and logo belong to the Morphe project. Use at your own risk.
