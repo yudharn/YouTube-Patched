@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="YouTube Patched — YouTube / YouTube Music / Gboard - Morphe">
+</p>
+
 # YouTube, YouTube Music & Gboard Morphe (Root & NonRoot)
 
 [![Latest release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyudharn%2FYouTube-Patched%2Fmain%2Fbadges%2Frelease.json)](https://github.com/yudharn/YouTube-Patched/releases/latest)
