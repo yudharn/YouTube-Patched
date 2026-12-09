@@ -14,45 +14,45 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/02-youtube-music.jpg"><img src="assets/screenshots/02-youtube-music.jpg" width="250" alt="YouTube Music home screen, signed in with a Google account"></a><br>
-      <sub><b>YouTube Music</b><br>Signed in through regular Play Services</sub>
+      <b>YouTube Music</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/01-youtube-premium.jpg"><img src="assets/screenshots/01-youtube-premium.jpg" width="250" alt="YouTube Premium home screen, ads removed"></a><br>
-      <sub><b>YouTube</b><br>Premium home, ads gone, stock icon and name</sub>
+      <b>YouTube</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/03-youtube-music-lyrics.jpg"><img src="assets/screenshots/03-youtube-music-lyrics.jpg" width="250" alt="YouTube Music lyrics screen with translation"></a><br>
-      <sub><b>YouTube Music</b><br>Lyrics with translation</sub>
+      <b>YouTube Music - Lyrics</b>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/04-gboard-frosted-glass.jpg"><img src="assets/screenshots/04-gboard-frosted-glass.jpg" width="250" alt="Gboard Frosted Glass settings"></a><br>
-      <sub><b>Gboard - Frosted Glass</b></sub>
+      <b>Gboard - Frosted Glass</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/06-gboard-custom-themes.jpg"><img src="assets/screenshots/06-gboard-custom-themes.jpg" width="250" alt="Gboard custom theme picker"></a><br>
-      <sub><b>Gboard - Costume Theme</b></sub>
+      <b>Gboard - Costume Theme</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/05-gboard-patches.jpg"><img src="assets/screenshots/05-gboard-patches.jpg" width="250" alt="Gboard patch settings menu"></a><br>
-      <sub><b>Gboard - Patches</b></sub>
+      <b>Gboard - Patches</b>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/07-gboard-clipboard.jpg"><img src="assets/screenshots/07-gboard-clipboard.jpg" width="250" alt="Gboard Clipboard settings"></a><br>
-      <sub><b>Gboard - Clipboard</b></sub>
+      <b>Gboard - Clipboard</b>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
-      <sub><b>Frosted Blur On Gboard</b></sub>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/gboard-frosted-blur.gif"><img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"></a><br>
+      <b>Frosted Blur On Gboard</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/08-gboard-keys-layout.jpg"><img src="assets/screenshots/08-gboard-keys-layout.jpg" width="250" alt="Gboard Keys, Layout and Symbols settings"></a><br>
-      <sub><b>Gboard - Keys, Layout &amp; Symbols</b></sub>
+      <b>Gboard - Keys, Layout &amp; Symbols</b>
     </td>
   </tr>
 </table>
