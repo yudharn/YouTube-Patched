@@ -12,7 +12,7 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
 
 ## Screenshots
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="assets/screenshots/02-youtube-music.jpg"><img src="assets/screenshots/02-youtube-music.jpg" width="250" alt="YouTube Music home screen, signed in with a Google account"></a><br>
@@ -47,7 +47,7 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
       <b>Gboard - Clipboard</b>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="assets/gboard-frosted-blur.gif"><img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"></a><br>
+      <a href="assets/gboard-frosted-blur.gif"><img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="250"></a><br>
       <b>Frosted Blur On Gboard</b>
     </td>
     <td align="center" valign="top" width="33%">
