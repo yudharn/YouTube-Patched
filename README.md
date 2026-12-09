@@ -41,12 +41,13 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
       <sub><b>Gboard - Patches</b></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
+      <sub><b>Frosted Blur On Gboard</b></sub>
+    </td>
+  </tr>
 </table>
-
-<p align="center">
-  <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
-  <b>Frosted Blur On Gboard</b>
-</p>
 
 The screenshots above show the ROOT builds. How the two variants differ from the default patch settings:
 
