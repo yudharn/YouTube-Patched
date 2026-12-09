@@ -183,6 +183,6 @@ Please report bugs in the patches themselves to their own repo: [Morphe patches]
 
 The patches inside these APKs are licensed under the GNU GPLv3, see [LICENSE](LICENSE). [NOTICE](NOTICE) carries the extra terms Morphe and Gboard Patches ask every derivative build to keep. The patch source code is at [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) and [jasonwu1994/Gboard-patches](https://github.com/jasonwu1994/Gboard-patches). The bundled MicroG Re APK in NONROOT releases is licensed under the Apache License, Version 2.0, see [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt); its source is at [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE).
 
-These builds are modified versions of the Morphe patches, not official Morphe builds. The changes (the update check, the "Check for updates" entry and the settings title) are not part of Morphe.
+These builds are modified versions of the Morphe patches, not official Morphe builds. The changes (the update check, the "Check for updates" entry and the settings title) are not part of Morphe. Report problems with them here, not to the Morphe team.
 
 YouTube, YouTube Music and Gboard are Google's apps and are not covered by that license. This project has no connection to Google, the Morphe team or jasonwu1994. The "Morphe" name and logo belong to the Morphe project. Use at your own risk.
