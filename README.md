@@ -14,43 +14,43 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/02-youtube-music.jpg" width="200" alt="YouTube Music home screen, signed in with a Google account"><br>
       <b>YouTube Music</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/01-youtube-premium.jpg" width="200" alt="YouTube Premium home screen, ads removed"><br>
       <b>YouTube</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/03-youtube-music-lyrics.jpg" width="200" alt="YouTube Music lyrics screen with translation"><br>
       <b>YouTube Music - Lyrics</b>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/04-gboard-frosted-glass.jpg" width="200" alt="Gboard Frosted Glass settings"><br>
       <b>Gboard - Frosted Glass</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/06-gboard-custom-themes.jpg" width="200" alt="Gboard custom theme picker"><br>
       <b>Gboard - Costume Theme</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/05-gboard-patches.jpg" width="200" alt="Gboard patch settings menu"><br>
       <b>Gboard - Patches</b>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/07-gboard-clipboard.jpg" width="200" alt="Gboard Clipboard settings"><br>
       <b>Gboard - Clipboard</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
       <b>Frosted Blur On Gboard</b>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="assets/screenshots/08-gboard-keys-layout.jpg" width="200" alt="Gboard Keys, Layout and Symbols settings"><br>
       <b>Gboard - Keys, Layout &amp; Symbols</b>
     </td>
