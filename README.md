@@ -15,12 +15,12 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="assets/screenshots/01-youtube-premium.jpg"><img src="assets/screenshots/01-youtube-premium.jpg" width="250" alt="YouTube Premium home screen, ads removed"></a><br>
-      <sub><b>YouTube</b><br>Premium home, ads gone, stock icon and name</sub>
-    </td>
-    <td align="center" width="33%">
       <a href="assets/screenshots/02-youtube-music.jpg"><img src="assets/screenshots/02-youtube-music.jpg" width="250" alt="YouTube Music home screen, signed in with a Google account"></a><br>
       <sub><b>YouTube Music</b><br>Signed in through regular Play Services</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/01-youtube-premium.jpg"><img src="assets/screenshots/01-youtube-premium.jpg" width="250" alt="YouTube Premium home screen, ads removed"></a><br>
+      <sub><b>YouTube</b><br>Premium home, ads gone, stock icon and name</sub>
     </td>
     <td align="center" width="33%">
       <a href="assets/screenshots/03-youtube-music-lyrics.jpg"><img src="assets/screenshots/03-youtube-music-lyrics.jpg" width="250" alt="YouTube Music lyrics screen with translation"></a><br>
