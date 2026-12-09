@@ -44,7 +44,7 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
 </table>
 
 <p align="center">
-  <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="320"><br>
+  <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
   <b>Frosted Blur On Gboard</b>
 </p>
 
