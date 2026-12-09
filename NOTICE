@@ -33,10 +33,47 @@ service marks, or logos.
 
 This repository
 
-The APKs published here are modified builds of YouTube and YouTube Music
-made with Morphe patches. They are not official Morphe or Google releases.
-They are marked as modified versions with the settings entry
-"Morphe (Patch By Yudharn)".
+The APKs published here are modified builds of YouTube, YouTube Music
+and Gboard made with Morphe patches and Gboard Patches. They are not
+official Morphe, Google or jasonwu1994 releases. They are marked as
+modified versions with the settings entries "Morphe (Build By Yudharn)"
+in the YouTube apps and "Patches - Build By Yudharn" in Gboard.
 
-Morphe patches source: https://github.com/MorpheApp/morphe-patches
-Morphe CLI source:     https://github.com/MorpheApp/morphe-desktop
+The NONROOT YouTube builds sign in through MicroG Re. The bundled
+microg-<version>.apk files are unmodified downloads from the MicroG Re
+releases and are licensed under the Apache License, Version 2.0; see
+licenses/Apache-2.0.txt. The licenses/ directory also carries the
+CC-BY-4.0 and CC0 license texts for the artwork MicroG Re ships.
+
+Morphe patches source:  https://github.com/MorpheApp/morphe-patches
+Morphe CLI source:      https://github.com/MorpheApp/morphe-desktop
+Gboard Patches source:  https://github.com/jasonwu1994/Gboard-patches
+MicroG Re source:       https://github.com/MorpheApp/MicroG-RE
+
+=============
+
+Gboard Patches NOTICE
+
+https://github.com/jasonwu1994/Gboard-patches
+
+Morphe NOTICE
+=============
+
+7c. Project Name Restriction
+----------------------------
+
+This license does not grant permission to use the name "Morphe", or any
+name, logo, or branding that is confusingly similar, as the name or
+primary identifying mark of any modified version, fork, or derivative work.
+
+Any redistribution or derivative work must adopt a distinct name and
+branding that clearly differentiates it from the Morphe project and does
+not cause confusion as to source or origin.
+
+References to Morphe are permitted solely for descriptive compatibility
+purposes (e.g., "compatible with Morphe" or "XYZ patches for use with Morphe"),
+provided that such references:
+
+- Are accurate, factual, and non-misleading;
+- Do not suggest authorship by the Morphe project; and
+- Appear only in a secondary or descriptive context, not as part of the product or project name.
