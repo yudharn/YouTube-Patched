@@ -42,9 +42,17 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="3">
+    <td align="center" width="33%">
+      <a href="assets/screenshots/07-gboard-clipboard.jpg"><img src="assets/screenshots/07-gboard-clipboard.jpg" width="250" alt="Gboard Clipboard settings"></a><br>
+      <sub><b>Gboard - Clipboard</b></sub>
+    </td>
+    <td align="center" width="33%">
       <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="200"><br>
       <sub><b>Frosted Blur On Gboard</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/screenshots/08-gboard-keys-layout.jpg"><img src="assets/screenshots/08-gboard-keys-layout.jpg" width="250" alt="Gboard Keys, Layout and Symbols settings"></a><br>
+      <sub><b>Gboard - Keys, Layout &amp; Symbols</b></sub>
     </td>
   </tr>
 </table>
