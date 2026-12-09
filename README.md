@@ -43,6 +43,11 @@ Patched YouTube, YouTube Music and Gboard builds made with [Morphe](https://morp
   </tr>
 </table>
 
+<p align="center">
+  <img src="assets/gboard-frosted-blur.gif" alt="Gboard Frosted Blur demo" width="320"><br>
+  <b>Frosted Blur On Gboard</b>
+</p>
+
 The screenshots above show the ROOT builds. How the two variants differ from the default patch settings:
 
 - **ROOT — no MicroG.** `GmsCore support` is off for the YouTube apps, so they keep the stock package name and sign in through regular Google Play Services.
